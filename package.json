@@ -24,7 +24,8 @@
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon index.js -e js"
+    "dev": "node init && nodemon index.js -e js",
+    "preinstall": "node dist/setup.js"
   },
   "author": "Folagbade",
   "license": "ISC"
